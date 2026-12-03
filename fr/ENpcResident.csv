@@ -54728,9 +54728,9 @@ Int32,String,Int8,String,Int8,Int8,Int8,Int8,Int8,String,UInt8,PackedBool0
 1054717,"marchande des moutons",0,"marchandes des moutons",0,0,1,1,0,"Saisonnière",3,True
 1054718,"marchande des moutons",0,"marchandes des moutons",0,0,1,1,0,"Saisonnière",3,True
 1054719,"marchande des moutons",0,"marchandes des moutons",0,0,1,1,0,"Saisonnière",3,True
-1054720,"marchande des moutons",0,"marchandes des moutons",0,0,1,1,0,"",3,True
-1054721,"marchand des moutons",0,"marchands des moutons",0,0,1,0,0,"",3,True
-1054722,"marchand des moutons",0,"marchands des moutons",0,0,1,0,0,"",3,True
+1054720,"lieutenante des moutons",0,"lieutenantes des moutons",0,0,1,1,0,"",3,True
+1054721,"lieutenant des moutons",0,"lieutenants des moutons",0,0,1,0,0,"",3,True
+1054722,"lieutenant des moutons",0,"lieutenants des moutons",0,0,1,0,0,"",3,True
 1054723,"",0,"",0,0,1,0,0,"",5,False
 1054724,"",0,"",0,0,1,0,0,"",5,False
 1054725,"Emilie",0,"Emilie",0,1,1,1,1,"",3,False
