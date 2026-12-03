@@ -54245,9 +54245,9 @@ Int32,String,Int8,String,Int8,Int8,Int8,Int8,Int8,String,UInt8,PackedBool0
 1054240,"",0,"",0,0,1,0,0,"",4,False
 1054241,"Mugen",3,"NONE",1,0,0,0,1,"",4,False
 1054242,"Träumelein",4,"Träumeleins",1,0,1,2,0,"",4,False
-1054243,"unerfahren[a] Fischer",4,"unerfahren[a] Fischer",2,0,1,0,0,"",4,False
+1054243,"Fischer",4,"Fischer",2,0,1,0,0,"",4,False
 1054244,"Köchin",3,"Köchinnen",1,0,1,1,0,"",4,False
-1054245,"Weinhändler",4,"Weinhändler",2,0,1,0,0,"",4,False
+1054245,"Händler",4,"Händler",2,0,1,0,0,"",4,False
 1054246,"",0,"",0,0,1,0,0,"",4,False
 1054247,"",0,"",0,0,1,0,0,"",4,False
 1054248,"",0,"",0,0,1,0,0,"",4,False
@@ -54686,9 +54686,9 @@ Int32,String,Int8,String,Int8,Int8,Int8,Int8,Int8,String,UInt8,PackedBool0
 1054681,"Träumelein",4,"Träumeleins",1,0,1,2,0,"",5,False
 1054682,"Mugen",3,"NONE",1,0,0,0,1,"",3,False
 1054683,"Träumelein",4,"Träumeleins",1,0,1,2,0,"",3,False
-1054684,"unerfahren[a] Fischer",4,"unerfahren[a] Fischer",2,0,1,0,0,"",3,False
+1054684,"Fischer",4,"Fischer",2,0,1,0,0,"",3,False
 1054685,"Köchin",3,"Köchinnen",1,0,1,1,0,"",3,False
-1054686,"Weinhändler",4,"Weinhändler",2,0,1,0,0,"",3,False
+1054686,"Händler",4,"Händler",2,0,1,0,0,"",3,False
 1054687,"Mugen",3,"NONE",1,0,0,0,1,"",3,False
 1054688,"Träumelein",4,"Träumeleins",1,0,1,2,0,"",3,False
 1054689,"Schafministerin",3,"Schafministerinnen",1,0,1,1,0,"",3,False
@@ -54722,7 +54722,7 @@ Int32,String,Int8,String,Int8,Int8,Int8,Int8,Int8,String,UInt8,PackedBool0
 1054717,"Schafhändlerin",3,"Schafhändlerinnen",1,0,1,1,0,"Saisonales Geschäft",3,True
 1054718,"Schafhändlerin",3,"Schafhändlerinnen",1,0,1,1,0,"Saisonales Geschäft",3,True
 1054719,"Schafhändlerin",3,"Schafhändlerinnen",1,0,1,1,0,"Saisonales Geschäft",3,True
-1054720,"Schafleutnant",4,"Schafleutnants",1,0,1,0,0,"",3,True
+1054720,"Schafleutnantin",3,"Schafleutnantinnen",1,0,1,1,0,"",3,True
 1054721,"Schafleutnant",4,"Schafleutnants",1,0,1,0,0,"",3,True
 1054722,"Schafleutnant",4,"Schafleutnants",1,0,1,0,0,"",3,True
 1054723,"",0,"",0,0,1,0,0,"",5,False
